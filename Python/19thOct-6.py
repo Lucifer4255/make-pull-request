@@ -1,3 +1,4 @@
+import utils.session
 def searchMatrix(matrix, target):
         if len(matrix) == 0 or len(matrix[0]) == 0:
             return False
